@@ -1,8 +1,5 @@
 # datascience
 Data Science internship project using Python to analyse customer behaviour in the beauty and wellness industry.
-# Beauty and Wellness Data Cleaning and Preprocessing
-
-## Week 3 Internship Task
 
 ### Project Overview
 This project focuses on developing a data cleaning and preprocessing pipeline for a beauty and wellness dataset. The main aim is to identify data quality issues and prepare the dataset for further analysis and machine learning.
